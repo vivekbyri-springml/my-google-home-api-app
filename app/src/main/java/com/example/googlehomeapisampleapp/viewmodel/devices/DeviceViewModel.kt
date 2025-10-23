@@ -28,7 +28,7 @@ import com.google.home.HomeDevice
 import com.google.home.Trait
 import com.google.home.TraitFactory
 import com.google.home.automation.UnknownDeviceType
-import com.google.home.google.GoogleCameraDevice
+// import com.google.home.google.GoogleCameraDevice
 import com.google.home.google.GoogleDisplayDevice
 import com.google.home.matter.standard.BooleanState
 import com.google.home.matter.standard.ColorTemperatureLightDevice
@@ -147,9 +147,10 @@ class DeviceViewModel (val device: HomeDevice) : ViewModel() {
                 if (typeInSet.metadata.isPrimaryType) {
                     primaryType = typeInSet
                 } // workaround for devices that didn't mark primary types
-                else if (typeInSet is GoogleCameraDevice) {
-                    primaryType = typeInSet
-                } else if (typeInSet is OnOffLightDevice) {
+                // else if (typeInSet is GoogleCameraDevice) {
+                //     primaryType = typeInSet
+                // }
+                else if (typeInSet is OnOffLightDevice) {
                     primaryType = typeInSet
                 }
             }
@@ -203,8 +204,8 @@ class DeviceViewModel (val device: HomeDevice) : ViewModel() {
             ContactSensorDevice to BooleanState,
             OccupancySensorDevice to OccupancySensing,
             ThermostatDevice to Thermostat,
-            GoogleCameraDevice to OnOff,
-            GoogleDisplayDevice to OnOff,
+            // GoogleCameraDevice to OnOff,
+            GoogleDisplayDevice to OnOff
         )
 
         // Map determining the user readable value for this device:
@@ -220,7 +221,7 @@ class DeviceViewModel (val device: HomeDevice) : ViewModel() {
             ContactSensorDevice to "Sensor",
             OccupancySensorDevice to "Sensor",
             ThermostatDevice to "Thermostat",
-            GoogleCameraDevice to "Camera",
+            // GoogleCameraDevice to "Camera",
             GoogleDisplayDevice to "Hub"
         )
 

@@ -1,0 +1,43 @@
+{
+  "project_info": {
+    "project_number": "607746856254",
+    "project_id": "smarthome-camera-poc",
+    "storage_bucket": "smarthome-camera-poc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607746856254:android:abc123def456ghi789",
+        "android_client_info": {
+          "package_name": "com.example.googlehomeapisampleapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "607746856254-l6167ho8m4vd21dva1liijdti8g6ua3p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.googlehomeapisampleapp",
+            "certificate_hash": "59da5afc834a9ad92913bcc40428207fef728a7d"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForDemoOnly123456789"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "607746856254-l6167ho8m4vd21dva1liijdti8g6ua3p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.google.services)
     id("com.google.devtools.ksp")
     id("com.google.dagger.hilt.android")
     alias(libs.plugins.errorprone)
@@ -58,12 +59,12 @@ dependencies {
     // Matter Android Demo SDK
     implementation(libs.matter.android.demo.sdk)
 
-    // Camera
+    // Camera - COMMENTED OUT
     implementation("com.google.dagger:hilt-android:2.57.1")
     ksp("com.google.dagger:hilt-android-compiler:2.57.1")
     implementation("androidx.hilt:hilt-navigation-compose:1.3.0-rc01")
     ksp("androidx.hilt:hilt-compiler:1.3.0-rc01")
-    implementation("io.getstream:stream-webrtc-android:1.3.9")
-    implementation(libs.stream.webrtc.android)
+    // implementation("io.getstream:stream-webrtc-android:1.3.9")
+    // implementation(libs.stream.webrtc.android)
     implementation(libs.errorprone.annotations)
 }
